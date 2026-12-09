@@ -1,0 +1,89 @@
+INGENIERÍA DE SOFTWARE - BASE DE CONOCIMIENTOS DE UNISOFT IA
+
+TEMA: INTRODUCCIÓN A LA INGENIERÍA DE SOFTWARE
+La ingeniería de software es una disciplina de la ingeniería que aplica métodos, principios, técnicas y herramientas para desarrollar, operar y mantener sistemas de software de calidad. No se limita a escribir código: también incluye analizar necesidades, diseñar soluciones, probar el sistema y mantenerlo.
+Ejemplo: crear un sistema de matrícula universitaria requiere conocer los requisitos, diseñar la base de datos, implementar las funciones, realizar pruebas y corregir errores.
+
+TEMA: CICLO DE VIDA DEL SOFTWARE
+El ciclo de vida del software comprende las actividades necesarias para desarrollar y mantener un sistema. Generalmente incluye planificación, análisis de requisitos, diseño, implementación, pruebas, despliegue y mantenimiento. Las etapas pueden variar según el modelo de proceso utilizado.
+Ejemplo: para una biblioteca digital se identifican las necesidades, se diseña el sistema, se programa, se prueba y posteriormente se actualiza.
+
+TEMA: REQUISITOS FUNCIONALES Y NO FUNCIONALES
+Los requisitos funcionales describen las funciones o servicios que debe ofrecer el sistema. Los no funcionales establecen características o restricciones de calidad, como rendimiento, seguridad, disponibilidad y usabilidad.
+Ejemplo funcional: el sistema debe permitir registrar estudiantes.
+Ejemplo no funcional: una búsqueda de estudiantes debe responder en menos de dos segundos bajo las condiciones de carga especificadas.
+
+TEMA: INGENIERÍA DE REQUISITOS
+La ingeniería de requisitos consiste en descubrir, analizar, especificar, validar y gestionar las necesidades y restricciones de un sistema. Puede utilizar entrevistas, observación, cuestionarios, talleres y prototipos.
+Ejemplo: antes de desarrollar un sistema de ventas, se entrevista al administrador para identificar cómo registra productos y pedidos.
+
+TEMA: MODELO EN CASCADA
+El modelo en cascada organiza el desarrollo en etapas principalmente secuenciales, como requisitos, diseño, implementación, pruebas y mantenimiento. Resulta más apropiado cuando los requisitos son estables y están bien definidos. Su principal limitación es que los cambios tardíos pueden resultar costosos.
+Ejemplo: un sistema con especificaciones contractuales estables puede utilizar un enfoque secuencial.
+
+TEMA: MODELO INCREMENTAL
+El desarrollo incremental construye el sistema mediante entregas funcionales sucesivas. Cada incremento agrega capacidades al producto y permite recibir retroalimentación.
+Ejemplo: un sistema académico entrega primero el registro de estudiantes, después las calificaciones y finalmente los reportes.
+
+TEMA: METODOLOGÍAS ÁGILES
+Los enfoques ágiles favorecen la colaboración con el cliente, la entrega frecuente de software útil y la adaptación a los cambios. No significan trabajar sin planificación ni documentación.
+Ejemplo: un equipo desarrolla pequeñas funcionalidades de una aplicación, las revisa con los usuarios y ajusta las siguientes entregas.
+
+TEMA: SCRUM
+Scrum es un marco de trabajo ágil para resolver problemas complejos mediante ciclos llamados Sprints. Incluye responsabilidades como Product Owner, Scrum Master y Developers; eventos como Sprint Planning, Daily Scrum, Sprint Review y Sprint Retrospective; y artefactos como Product Backlog, Sprint Backlog e Increment.
+Ejemplo: un equipo planifica durante un Sprint la implementación del módulo de inicio de sesión y presenta el incremento al finalizar.
+
+TEMA: KANBAN
+Kanban es un método de gestión del trabajo que permite visualizar tareas, limitar el trabajo en progreso y mejorar el flujo. Un tablero puede utilizar columnas como Pendiente, En proceso y Terminado.
+Ejemplo: un equipo observa qué actividades están bloqueadas y evita iniciar demasiadas tareas simultáneamente.
+
+TEMA: DIFERENCIA ENTRE SCRUM Y KANBAN
+Scrum organiza el trabajo mediante Sprints y responsabilidades definidas. Kanban se centra en gestionar y mejorar un flujo continuo de trabajo. Ambos permiten visualizar tareas, pero sus mecanismos de gestión son diferentes.
+Ejemplo: un equipo de desarrollo puede usar Scrum para construir funcionalidades y un equipo de soporte puede usar Kanban para gestionar solicitudes.
+
+TEMA: UML
+UML significa Lenguaje Unificado de Modelado. Es un lenguaje visual utilizado para especificar, visualizar y documentar distintos aspectos de sistemas de software. Incluye diagramas estructurales y de comportamiento.
+Ejemplo: un diagrama de clases representa clases, atributos, operaciones y relaciones; un diagrama de secuencia representa interacciones entre participantes.
+
+TEMA: DIAGRAMA DE CASOS DE USO
+Un diagrama de casos de uso representa las interacciones entre actores externos y funcionalidades que ofrece un sistema. Permite visualizar qué servicios proporciona el sistema a sus usuarios.
+Ejemplo: en un sistema de biblioteca, un estudiante puede consultar libros y solicitar préstamos, mientras que un bibliotecario registra devoluciones.
+
+TEMA: DIAGRAMA DE CLASES
+El diagrama de clases describe la estructura estática de un sistema mediante clases, atributos, operaciones y relaciones, como asociaciones, herencia y composición.
+Ejemplo: las clases Estudiante, Curso y Matrícula pueden representar entidades y relaciones de un sistema académico.
+
+TEMA: HISTORIAS DE USUARIO
+Una historia de usuario expresa una necesidad desde la perspectiva de quien utiliza el producto. Un formato frecuente es: Como [tipo de usuario], quiero [funcionalidad], para [beneficio]. Debe acompañarse de criterios de aceptación verificables.
+Ejemplo: Como estudiante, quiero consultar mis calificaciones para conocer mi rendimiento académico.
+Criterio de aceptación: el estudiante autenticado puede consultar sus propias calificaciones.
+
+TEMA: PRUEBAS DE SOFTWARE
+Las pruebas de software buscan detectar defectos y proporcionar información sobre la calidad del producto. Incluyen pruebas unitarias, de integración, de sistema y de aceptación. Las pruebas reducen riesgos, pero no demuestran la ausencia absoluta de errores.
+Ejemplo: una prueba unitaria comprueba el cálculo de un promedio; una prueba de integración comprueba la comunicación entre el módulo de calificaciones y la base de datos.
+
+TEMA: VERIFICACIÓN Y VALIDACIÓN
+La verificación evalúa si los productos del desarrollo cumplen las especificaciones establecidas. La validación evalúa si el sistema satisface las necesidades de sus usuarios y su propósito previsto.
+Ejemplo: verificar que el inicio de sesión cumpla sus requisitos técnicos y validar que resulte adecuado para los estudiantes.
+
+TEMA: MANTENIMIENTO DEL SOFTWARE
+El mantenimiento incluye modificaciones posteriores a la entrega. Puede ser correctivo para solucionar fallos, adaptativo para responder a cambios del entorno, perfectivo para mejorar características y preventivo para reducir problemas futuros.
+Ejemplo: corregir un error de cálculo es mantenimiento correctivo; adaptar una aplicación a una nueva versión del sistema operativo es adaptativo.
+
+TEMA: CALIDAD DEL SOFTWARE
+La calidad del software incluye características como adecuación funcional, fiabilidad, seguridad, rendimiento, mantenibilidad y usabilidad. Su evaluación depende de requisitos, métricas y contexto de uso.
+Ejemplo: un sistema académico de calidad debe registrar correctamente las notas, proteger los datos y permitir operaciones comprensibles.
+
+TEMA: CONTROL DE VERSIONES Y GIT
+Un sistema de control de versiones registra cambios realizados en archivos y facilita la colaboración. Git permite crear commits, trabajar con ramas y fusionar modificaciones.
+Ejemplo: un equipo crea una rama para implementar el registro de estudiantes, prueba los cambios y posteriormente los integra al proyecto.
+
+TEMA: DOCUMENTACIÓN DEL SOFTWARE
+La documentación permite comunicar requisitos, decisiones de diseño, instrucciones de uso, interfaces y procedimientos de mantenimiento. Debe mantenerse actualizada para resultar útil.
+Ejemplo: un proyecto puede incluir especificación de requisitos, diagramas UML, documentación de API y manual de usuario.
+
+TEMA: CASO PRÁCTICO - SISTEMA DE MATRÍCULAS
+Para desarrollar un sistema de matrículas universitarias se identifican actores como estudiante y administrador. Entre sus requisitos funcionales están iniciar sesión, consultar asignaturas y registrar matrículas. Entre los no funcionales están la seguridad, disponibilidad y rendimiento. Puede diseñarse con UML, implementarse de forma incremental y validarse mediante pruebas con usuarios.
+
+TEMA: CASO PRÁCTICO - SISTEMA DE VENTAS
+Un sistema de ventas puede incluir catálogo de productos, registro de pedidos y reportes. Sus requisitos deben especificar reglas de negocio, usuarios y restricciones. El equipo puede gestionar tareas mediante Scrum o Kanban, modelar entidades con diagramas de clases y probar operaciones como crear pedidos y calcular totales.

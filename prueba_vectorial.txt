@@ -1,0 +1,13 @@
+INGENIERÍA DE SOFTWARE
+
+Scrum es un marco de trabajo ágil que permite organizar el desarrollo de software mediante ciclos cortos llamados sprints. Sus responsabilidades principales son Product Owner, Scrum Master y Developers.
+
+Kanban es un método de gestión visual que permite organizar las tareas mediante un tablero. Las tareas pueden clasificarse en pendientes, en proceso y finalizadas.
+
+Los requisitos funcionales describen las acciones que debe realizar un sistema. Los requisitos no funcionales describen características como seguridad, rendimiento y disponibilidad.
+
+El mantenimiento de software permite corregir errores, mejorar funcionalidades y adaptar un sistema a nuevas necesidades.
+
+PROYECTO AURORA
+
+El proyecto Aurora es un sistema académico ficticio desarrollado para gestionar las calificaciones de 350 estudiantes. Su código de identificación es AURORA-7826 y su presupuesto es de 4800 dólares. El proyecto utiliza Python y PostgreSQL.

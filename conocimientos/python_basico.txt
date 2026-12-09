@@ -1,0 +1,29 @@
+
+TEMA: ASISTENTE ACADEMICO UNISOFT IA
+
+PROGRAMACION ESTRUCTURADA:
+Es un paradigma de programacion que organiza el codigo mediante estructuras secuenciales, condicionales y repetitivas.
+Su objetivo es facilitar la lectura, el mantenimiento y la comprension de los programas.
+
+INGENIERIA DE SOFTWARE:
+Es una disciplina que aplica principios, metodos y herramientas para desarrollar, mantener y mejorar sistemas de software.
+Comprende actividades como el analisis de requisitos, diseño, desarrollo, pruebas y mantenimiento.
+
+REQUISITOS FUNCIONALES:
+Describen las funciones y servicios que debe proporcionar un sistema.
+Ejemplo: permitir que un estudiante inicie sesion con sus credenciales.
+
+REQUISITOS NO FUNCIONALES:
+Describen las caracteristicas de calidad y restricciones del sistema.
+Ejemplo: que una pagina responda en menos de tres segundos.
+
+INTELIGENCIA ARTIFICIAL:
+Es un campo de la informatica que desarrolla sistemas capaces de realizar tareas asociadas con capacidades inteligentes, como reconocer patrones, procesar lenguaje y apoyar decisiones.
+
+MODELOS DE LENGUAJE:
+Son modelos de inteligencia artificial entrenados para procesar y generar texto.
+Ejemplo: Qwen, utilizado en el proyecto UniSoft IA.
+
+METODOLOGIAS AGILES:
+Son enfoques de desarrollo de software que promueven entregas frecuentes, colaboracion y adaptacion a los cambios.
+Ejemplo: Scrum, que organiza el trabajo mediante iteraciones llamadas sprints.

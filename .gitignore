@@ -1,0 +1,43 @@
+# Entornos virtuales
+.venv/
+venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+
+# Bases de datos locales
+*.db
+*.db-shm
+*.db-wal
+
+# Credenciales
+.env
+.env.*
+!.env.example
+
+# Archivos subidos
+uploads/
+
+# Interfaz anterior con su propio Git
+agent-ui/
+
+# Dependencias y compilaciones
+node_modules/
+.svelte-kit/
+build/
+dist/
+.vercel/
+
+# Respaldos
+*.respaldo.*
+*.bak
+* copy.svelte
+# Respaldos adicionales
+backend.respaldo_historial.py
+
+# Archivos de pruebas
+probar_agno_postgres.py
+probar_postgres.py
+prueba_busqueda.py
+unisoft-web/src/routes/api/hola.txt
